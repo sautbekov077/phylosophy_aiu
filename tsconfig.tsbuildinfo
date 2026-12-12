@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/Header.tsx","./src/components/HomeView.tsx","./src/components/IosInstallModal.tsx","./src/components/QuizView.tsx","./src/components/ResultView.tsx","./src/components/SearchView.tsx","./src/data/questions.ts","./src/types/quiz.ts","./src/utils/storage.ts"],"version":"5.8.3"}
